@@ -48,4 +48,9 @@ public interface HateosResourceTesting2<H extends HateosResource<I>, I, C extend
     default H createJsonNodeMarshallingValue() {
         return this.createHateosResource();
     }
+
+    @Override
+    default Class<H> jsonNodeMarshallingValueType() {
+        return this.type();
+    }
 }
