@@ -19,6 +19,7 @@ package walkingkooka.net.http.server.hateos;
 
 
 import walkingkooka.reflect.PublicClassTesting;
+import walkingkooka.tree.json.marshall.JsonNodeMarshallUnmarshallContext;
 import walkingkooka.tree.json.marshall.JsonNodeMarshallerUnmarshallerTesting;
 
 import java.util.Optional;
@@ -26,8 +27,8 @@ import java.util.Optional;
 /**
  * Mixin interface for testing {@link HateosResource}
  */
-public interface HateosResourceTesting2<H extends HateosResource<I>, I> extends HateosResourceTesting,
-    JsonNodeMarshallerUnmarshallerTesting<H>,
+public interface HateosResourceTesting2<H extends HateosResource<I>, I, C extends JsonNodeMarshallUnmarshallContext> extends HateosResourceTesting,
+    JsonNodeMarshallerUnmarshallerTesting<H, JsonNodeMarshallUnmarshallContext>,
     PublicClassTesting<H> {
 
     default void hateosLinkIdAndCheck(final String expected) {
