@@ -19,8 +19,8 @@ package walkingkooka.net.http.server.hateos;
 
 import walkingkooka.collect.set.ImmutableSet;
 import walkingkooka.collect.set.ImmutableSetTesting;
-import walkingkooka.tree.json.marshall.JsonNodeMarshallerTesting2;
+import walkingkooka.tree.json.marshall.JsonNodeMarshallerUnmarshallerTesting;
 
 public interface HateosResourceSetTesting2<S extends ImmutableSet<H>, H extends HateosResource<I>, I> extends ImmutableSetTesting<S, H>,
-    JsonNodeMarshallerTesting2<S> {
+    JsonNodeMarshallerUnmarshallerTesting<S> {
 }
