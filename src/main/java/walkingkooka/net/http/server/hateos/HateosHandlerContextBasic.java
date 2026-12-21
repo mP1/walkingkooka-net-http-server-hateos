@@ -18,6 +18,8 @@
 package walkingkooka.net.http.server.hateos;
 
 import walkingkooka.Binary;
+import walkingkooka.ToStringBuilder;
+import walkingkooka.UsesToStringBuilder;
 import walkingkooka.logging.LoggingContext;
 import walkingkooka.logging.LoggingContextDelegator;
 import walkingkooka.net.header.ETag;
@@ -35,7 +37,8 @@ import java.util.Optional;
 final class HateosHandlerContextBasic implements HateosHandlerContext,
     BinaryTextContextDelegator,
     JsonNodeMarshallUnmarshallContextDelegator,
-    LoggingContextDelegator {
+    LoggingContextDelegator,
+    UsesToStringBuilder {
 
     static HateosHandlerContextBasic with(final BinaryTextContext binaryTextContext,
                                           final ETagComputer etagComputer,
@@ -130,6 +133,16 @@ final class HateosHandlerContextBasic implements HateosHandlerContext,
 
     @Override
     public String toString() {
-        return this.jsonNodeMarshallUnmarshallContext + " " + this.loggingContext;
+        return ToStringBuilder.buildFrom(this);
+    }
+
+    // UsesToStringBuilder..............................................................................................
+
+    @Override
+    public void buildToString(final ToStringBuilder builder) {
+        builder.label("jsonNodeMarshallUnmarshallContext")
+            .value(this.jsonNodeMarshallUnmarshallContext)
+            .label("loggingContext")
+            .value(this.loggingContext);
     }
 }
