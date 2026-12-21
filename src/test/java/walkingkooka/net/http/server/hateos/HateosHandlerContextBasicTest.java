@@ -93,7 +93,7 @@ public final class HateosHandlerContextBasicTest implements HateosHandlerContext
     public void testToString() {
         this.toStringAndCheck(
             this.createContext(),
-            JSON_NODE_MARSHALL_UNMARSHALL_CONTEXT + " " + LOGGING_CONTEXT
+            "jsonNodeMarshallUnmarshallContext=[absolute-url, add-expression, and-expression, audit-info, big-decimal, big-integer, binary, boolean, boolean-list, byte, call-expression, character, charset, class, collection, csv-string-list, currency, currency-code, currency-code-set, currency-exchange, currency-exchange-set, currency-list, currency-value, data-url, date-time-symbols, date-time-symbols-list, decimal-number-symbols, decimal-number-symbols-list, divide-expression, double, e-tag-list, email-address, environment, environment-value-name, environment-value-name-set, equals-expression, expression-function-name, expression-function-parameter, expression-function-parameter-name, expression-number, expression-number-kind, float, greater-than-equals-expression, greater-than-expression, http-request, http-response, indentation, int, java.lang.Boolean, java.lang.Byte, java.lang.Character, java.la loggingContext=NONE nul"
         );
     }
 
